@@ -1,8 +1,8 @@
-from Enemy import *
-from Zombie import *
-from Ogre import * 
-from Hero import *
-from Weapon import *
+from practice.oop.Enemy import *
+from practice.oop.Zombie import *
+from practice.oop.Ogre import * 
+from practice.oop.Hero import *
+from practice.oop.Weapon import *
 
 def battle(e1:Enemy,e2:Enemy):
     e1.talk()

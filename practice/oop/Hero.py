@@ -1,4 +1,4 @@
-from Weapon import * 
+from practice.oop.Weapon import * 
 class Hero:
     def __init__(self, health_points, attack_damage):
         self.health_points = health_points

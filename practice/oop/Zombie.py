@@ -1,4 +1,4 @@
-from Enemy import *
+from practice.oop.Enemy import *
 import random
 class Zombie(Enemy):
     def __init__(self, health, dam):

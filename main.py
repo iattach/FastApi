@@ -1,7 +1,9 @@
 from fastapi import FastAPI,Request,status
+
+from .routers import admin, auth, todos
 from .models import Base
 from .database import engine
-from .routers import auth,todos,admin,users
+from .routers import users
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import RedirectResponse

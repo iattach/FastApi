@@ -237,6 +237,6 @@ homework_assignment_grades = {
     'homework_3' : 81,
     'homework_2' : 100
 }
-import lecture_one.grades_average as grade_service
+import practice.lecture_one.grades_average as grade_service
 
 grade_service.calculate_homework(homework_assignment_grades)
