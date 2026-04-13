@@ -1,0 +1,5 @@
+/fastapidev/
+__pycache__
+/TodoApp/__pycache__
+/TodoApp/alembic
+/*.db
